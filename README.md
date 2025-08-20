@@ -45,12 +45,12 @@ O objetivo é centralizar minhas informações profissionais e demonstrar meus c
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/seu-usuario/seu-repositorio.git
+   git clone https://github.com/SamuelBratho-developer/Portifolio-html-responsive.git
    ```
 
 2. Acesse a pasta do projeto:
    ```bash
-   cd seu-repositorio
+   cd portifolio-html-responsive
    ```
 
 3. Abra o arquivo `index.html` no navegador:
@@ -62,18 +62,11 @@ O objetivo é centralizar minhas informações profissionais e demonstrar meus c
 
 ---
 
-## 📸 Demonstração
-
-> (Adicione aqui prints do projeto ou link do GitHub Pages se publicar online)
-
----
 
 ## 📬 Contato
 
 👤 **Samuel Bratho**  
-📧 Email: [seuemail@hotmail.com](mailto:seuemail@hotmail.com)  
-💼 LinkedIn: [Seu LinkedIn](https://linkedin.com)  
-🐙 GitHub: [Seu GitHub](https://github.com)
+📧 Email: [devsamuelbratho@gmail.com)  
 
 ---
 
